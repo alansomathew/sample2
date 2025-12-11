@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html forms</title>
+</head>
+<body>
+    <form method="get" enctype="multipart/form-data">
+        <label for="fname">name</label>
+        <input type="date" name="fname" placeholder="Enter The name" id="fname"><br>
+        <label for="address"></label>
+        <textarea name="address" id="address" rows="2"></textarea>
+<br>
+        <!-- radio and checkbox -->
+         <label for="">Gender</label>
+         <input type="radio" name="gender" value="male" id="male">male
+         <input type="radio" name="gender" value="female" id="female">female
+
+<br>
+         <!-- select option -->
+            <label for="cars">Choose a car:</label>
+            <select name="cars" id="cars">
+                <option value="">select</option>
+                <option value="volvo">Volvo</option>
+                <option value="saab">Saab</option>
+                <option value="fiat">Fiat</option>
+                <option value="audi">Audi</option>
+            </select>
+<br>
+            <input type="file" name="myfile" id="myfile" accept=".pdf">
+<br>
+        <input type="submit" value="Save">
+
+
+    </form>
+</body>
+</html> 

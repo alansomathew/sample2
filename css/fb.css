@@ -1,0 +1,60 @@
+.topbar{
+    background-color: blue;
+   display: flex;
+   flex-direction: row;
+   /* flex-wrap: wrap; */
+   justify-content:space-evenly;
+    align-items: center;
+
+}
+.box{
+    background-color: aqua;
+    width: 100px;
+   text-align: center;
+    margin: 10px;
+    line-height: 75px;
+    font-size: 30px;
+}
+
+.box1{
+    background-color: aqua;
+    width: 100px;
+    height: 60px;
+   text-align: center;
+    margin: 10px;
+    line-height: 75px;
+    font-size: 30px;
+}
+
+
+/* media quries */
+@media (max-width: 600px) {
+    .topbar{
+        flex-direction: column;
+    }
+}
+
+/* pseudo classes */
+.box:hover{
+    background-color: red;
+   
+}
+
+/* animations */
+.box{
+    animation: move 2s infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes move {
+   0%{transform: rotate(0deg);
+    background-color: aqua;
+   }
+    50%{transform: rotate(360deg);
+     background-color: yellow;
+    }
+    100%{transform: rotate(0deg);
+     background-color: aqua;
+}
+
+   
+}
